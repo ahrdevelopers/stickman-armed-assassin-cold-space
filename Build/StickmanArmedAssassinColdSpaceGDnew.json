@@ -1,0 +1,17 @@
+{
+"companyName": "Poison Games",
+"productName": "Stickman Armed Assassin: Cold Space",
+"productVersion": "1.0",
+"dataUrl": "StickmanArmedAssassinColdSpaceGDnew.data.unityweb",
+"wasmCodeUrl": "StickmanArmedAssassinColdSpaceGDnew.wasm.code.unityweb",
+"wasmFrameworkUrl": "StickmanArmedAssassinColdSpaceGDnew.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "StickmanArmedAssassinColdSpaceGDnew.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.8f1"
+}
